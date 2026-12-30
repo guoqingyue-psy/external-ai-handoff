@@ -1,0 +1,33 @@
+# Public handoff only. New files are ignored unless explicitly allowed.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/AGENTS.md
+!/START_HERE.md
+!/LEARNING_GOALS.md
+!/AI_WORKFLOW.md
+!/HANDOFF.md
+!/COPY_PROMPT.md
+!/docs/
+/docs/*
+!/docs/LOCAL_CHECK.md
+!/tools/
+/tools/*
+!/tools/*.py
+!/src/
+/src/*
+!/src/*.py
+!/tests/
+/tests/*
+!/tests/test_*.py
+
+# Even a permitted code directory should not carry local settings.
+**/local*.py
+**/*_local.py
+**/*secret*.py
+**/*credential*.py
+**/config.py
+**/.*
+!/.gitignore
+!/.gitattributes
